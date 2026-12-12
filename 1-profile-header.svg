@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 132" width="390" height="132" role="img" aria-label="Ahmed El-khatib, teaching assistant at Luxor University, master's researcher at Sohag University, youtube.com/@el5hatib">
+  <rect x="0" y="6" width="3" height="100" fill="#2f81f7"/>
+  <text x="16" y="34" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="25" font-weight="600" letter-spacing="-0.3" fill="#2f81f7">Ahmed El-khatib</text>
+  <text x="16" y="61" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#6e7681">Teaching assistant, Luxor University</text>
+  <text x="16" y="80" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#6e7681">Master's researcher, Sohag University</text>
+  <text x="16" y="106" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#2f81f7" text-decoration="underline">youtube.com/@el5hatib</text>
+  <line x1="0" y1="126" x2="390" y2="126" stroke="#6e7681" stroke-width="1" stroke-opacity="0.35"/>
+</svg>
