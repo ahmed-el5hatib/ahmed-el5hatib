@@ -5,7 +5,6 @@
 
 I build open-source tools for students and for teaching.
 
-أشرح مقررات كاملة باللغة العربية على [يوتيوب](https://youtube.com/@el5hatib).
 
 ## Projects
 
