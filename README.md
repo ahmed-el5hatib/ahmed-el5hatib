@@ -1,20 +1,28 @@
 # Ahmed El-khatib
 
-Teaching assistant at Luxor University, Faculty of Computer Science and Information. MSc researcher in post-quantum cryptography for constrained devices at the Faculty of Computer Science and Artificial Intelligence, Sohag University. I teach operating systems, networks and security in Arabic on [YouTube](https://youtube.com/@el5hatib).
+Teaching assistant at Luxor University. I build open-source apps that run offline and keep your data on your own machine, and I teach operating systems, networks and security in Arabic on [YouTube](https://youtube.com/@el5hatib).
 
-## Research
+## Apps
 
-- **[MantiQ-Auth](https://github.com/ahmed-el5hatib/MantiQ-Auth)**: hybrid ML-DSA-65 and ECDSA-P256 signatures for authenticating medical images in a PACS.
-- **[Kyber memory forensics](https://github.com/ahmed-el5hatib/kyber-memory-forensics)**: generating Kyber-512 keys with liboqs and tracing them in memory with WinDbg.
+### [Sabil · سبيل](https://github.com/ahmed-el5hatib/sabil-app)
 
-## Tools I build for students
+An Arabic app for learning the Qur'an: the 604-page mushaf with recitations from more than 300 readers, lessons and podcasts from the sheikhs' own channels, the daily wird, a khatma, and Sahih al-Bukhari in full. Offline first, no account, no server.
 
-- **[Nazzel](https://github.com/ahmed-el5hatib/nazzel)**: a desktop download manager for Windows and Linux, HTTP downloads split across parallel connections with crash-safe resume, video links through yt-dlp. MIT.
-- **[Tabasheer](https://github.com/ahmed-el5hatib/Tabasheer)**: an offline whiteboard for teaching, with a 270-symbol diagram library and full right-to-left Arabic. MIT.
-- **[Sabaka](https://ahmed-el5hatib.github.io/sabaka/)**: a network simulator in the browser. Drag devices, cable them, watch packets hop; VLANs, OSPF, ACLs and NAT, with 13 lessons in Arabic. MIT.
-- **[CPU Scheduling Simulator](https://github.com/ahmed-el5hatib/CPU-Scheduling-Simulator)**: FCFS, SJF, priority and round robin with an animated Gantt chart. MIT.
-- **[deflate](https://github.com/ahmed-el5hatib/deflate)**: a deterministic, no-model checker and fixer for AI-tell writing patterns in LaTeX papers. MIT.
-- **[Platmap](https://github.com/ahmed-el5hatib/platmap)**: a visual file manager with a storage map of a drive and duplicate detection. MIT.
+**Windows** [installer](https://github.com/ahmed-el5hatib/sabil-app/releases/latest) · **Android** [APK](https://github.com/ahmed-el5hatib/sabil-android/releases/latest)
+
+### [Nazzel · نزّل](https://github.com/ahmed-el5hatib/nazzel)
+
+A download manager. Any file over HTTP/HTTPS is split across parallel connections, with pause and resume that survives a crash, and video links go through yt-dlp with a format picker and an audio-only option.
+
+**Windows and Linux** [download](https://github.com/ahmed-el5hatib/nazzel/releases/latest) · **Android** [APK](https://github.com/ahmed-el5hatib/nazzel-android/releases/latest)
+
+### [Tabasheer · تباشير](https://github.com/ahmed-el5hatib/Tabasheer)
+
+An offline whiteboard for teaching and diagramming: pen and shapes with a 270-symbol diagram library, full right-to-left Arabic, PNG/SVG/PDF export including IEEE paper sizes, a presenter mode with slides, and a paper editor with live LaTeX.
+
+**Windows and Linux** [download](https://github.com/ahmed-el5hatib/Tabasheer/releases/latest) · **Android** [debug APK](https://github.com/ahmed-el5hatib/Tabasheer/releases/latest)
+
+**More tools:** [Sabaka](https://ahmed-el5hatib.github.io/sabaka/) · [CPU Scheduling Simulator](https://github.com/ahmed-el5hatib/CPU-Scheduling-Simulator) · [deflate](https://github.com/ahmed-el5hatib/deflate) · [Platmap](https://github.com/ahmed-el5hatib/platmap)
 
 ## Teaching
 
