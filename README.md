@@ -8,7 +8,7 @@ Teaching assistant at Luxor University. I build open-source apps that run offlin
 
 An Arabic app for learning the Qur'an: the 604-page mushaf with recitations from more than 300 readers, lessons and podcasts from the sheikhs' own channels, the daily wird, a khatma, and Sahih al-Bukhari in full. Offline first, no account, no server.
 
-**Windows** [installer](https://github.com/ahmed-el5hatib/sabil-app/releases/latest) · **Android** [APK](https://github.com/ahmed-el5hatib/sabil-android/releases/latest)
+**Windows** [installer](https://github.com/ahmed-el5hatib/sabil-app/releases/latest) · **Android** [APK](https://github.com/ahmed-el5hatib/sabil-android/releases/latest) · **Web** [open](https://ahmed-el5hatib.github.io/sabil-web/)
 
 ### [Nazzel · نزّل](https://github.com/ahmed-el5hatib/nazzel)
 
