@@ -1,6 +1,6 @@
 # Ahmed El-khatib
 
-Teaching assistant at Luxor University. I build open-source apps that run offline and keep your data on your own machine, and I teach operating systems, networks and security in Arabic on [YouTube](https://youtube.com/@el5hatib).
+Post-quantum cryptography, blockchain security and distributed systems. MSc researcher and teaching assistant at Luxor University. I build open-source apps that run offline and keep your data on your own machine, and I teach operating systems, networks and security in Arabic on [YouTube](https://youtube.com/@el5hatib).
 
 ## Apps
 
